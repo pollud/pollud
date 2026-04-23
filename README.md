@@ -22,8 +22,8 @@ I'm at the intersection of **Cloud**, **AI/ML**, **Full Stack** and **IoT** — 
 
 ## 🚀 What I'm Working On
 
-### 🧗 Climbing Gym App *(in progress)*
-A mobile app for climbing gyms — think Stotk but better. Route tracking, community features, and progress logging for climbers of all levels.
+### 🧗 Climbing Gym Web App *(in progress)*
+A Web app for climbing gyms — think Stokt but better. Route tracking, community features, and progress logging for climbers of all levels.
 
 ### 🎮 IoT Live Game Platform
 A university project: a **full-stack IoT platform** for companies managing live escape rooms and interactive games. Real-time monitoring, security, and total environment control — a product designed to be actually sold.
