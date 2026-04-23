@@ -12,7 +12,7 @@
 
 ## 👋 Hey there! I'm Ludovico
 
-> *22 y/o engineer from Italy — I build things that work and climb things usually rocks.*
+> *22 y/o engineer from Italy — I build things that work and climb things (usually rocks).*
 
 I'm currently pursuing my **Master's Degree in ICT for Smart Societies** at **Politecnico di Torino**, after graduating in **Computer and Automation Engineering** at **La Sapienza, Rome**.
 
